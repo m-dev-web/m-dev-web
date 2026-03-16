@@ -1,5 +1,9 @@
-## Hi there 👋
-
+أنا مهدي، مطور مواقع (Full-Stack).
+​أركز على بناء مواقع عملية، سريعة، وذات كود نظيف. أهتم بالتفاصيل البرمجية التي تضمن أداءً مستقراً ومظهراً احترافياً بعيداً عن التعقيد الزائد.
+​تقنياتي:
+​HTML, CSS, JavaScript (Vanilla).
+​بناء وتطوير أنظمة ويب متكاملة.
+​تطوير أدوات برمجية لتحسين سير العمل.
 <!--
 **m-dev-web/m-dev-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
